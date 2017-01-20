@@ -11,12 +11,12 @@ With C++ templates and the CRTP all could be inlined. The examples shows how to 
 
 There are three different layers:
 
-the layer on the top, which is just a template:
+The layer on the top, which is just a template:
 
     template<class LowerLayer>
     class TopLayer : LowerLayer::template LayerImpl<TopLayer<LowerLayer>>{...}
 
-the layer on the bottom (`Layer0`), a type with an inner template. `Layer0` is provided by the framework and can be used as it is: (defined in [`Layer0.h`](https://github.com/GerdHirsch/Layers/blob/master/Layer0.h) )
+The layer on the bottom (`Layer0`), a type with an inner template. `Layer0` is provided by the framework and can be used as it is: (defined in [`Layer0.h`](https://github.com/GerdHirsch/Layers/blob/master/Layer0.h) )
 The `TopLayer` is handed over thru all layers to the `Layer0`.
 
     struct Layer0{
@@ -24,7 +24,7 @@ The `TopLayer` is handed over thru all layers to the `Layer0`.
         struct LayerImpl {..};
     };
 
-and the layers between them which are templates with inner templates:
+And the layers between them which are templates with inner templates:
 
     template<class LowerLayer>
     struct Layer4{
