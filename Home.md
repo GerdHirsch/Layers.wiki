@@ -40,4 +40,4 @@ With this in place, the top layer can use the services from the LowerLayers
 and the LowerLayers can send messages to the UpperLayers via `This()->` which 
 is provided from `Layer0`! 
 And all without the overhead of `virtual` functions,
-and if possible not even any function call at all, because of inline.
+and if possible not even any function call at all, because of inlining.
