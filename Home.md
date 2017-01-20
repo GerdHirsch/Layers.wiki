@@ -38,4 +38,5 @@ And the layers between them which are templates with inner templates:
     };
 With this in place, the top layer can use the services from the LowerLayers 
 and the LowerLayers can send messages to the UpperLayers via `This()->` which 
-is provided from `Layer0`!
+is provided from `Layer0`! And all without the overhead of `virtual` functions,
+not even any function call at all, because of inline.
