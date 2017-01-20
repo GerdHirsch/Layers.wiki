@@ -1,5 +1,7 @@
 This Repository is an example for implementing multi **exchangeable** layers with C++ templates CRTP.
 
+[next](https://github.com/GerdHirsch/Layers/wiki/Creating-a-stack-of-layers)
+
 This project is intended to be used as an area to experiment with the C++ template based (CRTP) implementation of multi layers.
 
 The technique used is based on 
@@ -41,3 +43,5 @@ and the LowerLayers can send messages to the UpperLayers via `This()->` which
 is provided from `Layer0`! 
 And all without the overhead of `virtual` functions,
 and if possible not even any function call at all, because of inlining.
+
+[next](https://github.com/GerdHirsch/Layers/wiki/Creating-a-stack-of-layers)
