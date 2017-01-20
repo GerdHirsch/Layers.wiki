@@ -9,16 +9,19 @@ With C++ templates and the CRTP all could be inlined. The examples shows how to 
 There ara three different layers:
 
 the layer on the top, which is just a template:
+
     template<class LowerLayer>
     class TopLayer : LowerLayer::template LayerImpl<TopLayer<LowerLayer>>{...}
 
 the layer on the bottom (Layer0), a type with an inner template, Layer0 is provided by the framework and can be used as it is: (defined in [`Layer0.h`](https://github.com/GerdHirsch/Layers/blob/master/Layer0.h) )
+
     struct Layer0{
         template<class TopLayer>
         struct LayerImpl {..};
     };
 
 and the layers between them which are templates with inner templates:
+
     template<class LowerLayer>
     struct Layer4{
         template<class TopLayer>
