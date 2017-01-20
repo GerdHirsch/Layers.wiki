@@ -19,6 +19,7 @@ The layer on the top, which is just a template:
 
     template<class LowerLayer>
     class TopLayer : LowerLayer::template LayerImpl<TopLayer<LowerLayer>>{...}
+Don't worry about the syntax, you will soon be used to it;-)
 
 The layer on the bottom (`Layer0`), a type with an inner template. `Layer0` is provided by the framework and can be used as it is: (defined in [`Layer0.h`](https://github.com/GerdHirsch/Layers/blob/master/Layer0.h) )
 The `TopLayer` is handed over thru all layers to the `Layer0`.
