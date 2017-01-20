@@ -6,7 +6,7 @@ To implement multiple exchangable layers in the conventional way using dynamic p
 
 With C++ templates and the CRTP all could be inlined. The examples shows how to implement the different layers.
 
-There ara three different layers:
+There are three different layers:
 
 the layer on the top, which is just a template:
 
