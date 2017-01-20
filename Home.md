@@ -16,7 +16,7 @@ you need some interfaces for each layer:
 
 With C++ templates and the CRTP all could be inlined. The examples shows how to implement the different layers.
 
-There are three different layers:
+There are three different kinds of layers:
 
 The layer on the top, which is just a template:
 
