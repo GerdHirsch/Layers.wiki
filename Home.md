@@ -1,4 +1,4 @@
-This Repository is an example for implementing multi layers with C++ templates CRTP.
+This Repository is an example for implementing multi **exchangeable** layers with C++ templates CRTP.
 
 This project is intended to be used as an area to experiment with the C++ template based (CRTP) implementation of multi layers.
 
