@@ -9,9 +9,10 @@ The technique used is based on
 
 To implement multiple exchangable layers in the conventional way 
 using dynamic polymorphism with virtual functions 
-you need two interfaces for each layer:
+you need some interfaces for each layer:
 * the service provided by the layer used from the upper layer and 
-* the service required by the layer implemented by the upper layer as callbacks.
+* the service required by the layer implemented by the upper layer as callback
+* the service required by the layer implemented by the lower layer as service
 
 With C++ templates and the CRTP all could be inlined. The examples shows how to implement the different layers.
 
