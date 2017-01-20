@@ -1,4 +1,7 @@
 This Repository is an example for implementing multi layers with C++ templates CRTP.
+
+This project is intended to be used as an area to experiment with the C++ template based (CRTP) implementation of multi layers.
+
 The technique used is based on 
 [Template Method CRTP](https://github.com/GerdHirsch/Cpp-TemplateFactoryMethod/wiki).
 
